@@ -1,0 +1,160 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="dark">
+  <title>Sunggun Lee</title>
+  <meta name="description" content="Sunggun Lee — Ph.D. student at the University of Pennsylvania, studying the safety of foundation models for robotics.">
+  <link rel="canonical" href="https://sunggunlee.github.io/">
+  <style>
+    /* Standalone, dark al-folio-inspired academic homepage. */
+    :root { color-scheme: dark; --bg:#1c1c1d; --text:#e9e9e9; --muted:#b2b2b5; --accent:#64d8d3; --line:#38383b; --outline:#77777b; }
+    * { box-sizing:border-box; }
+    html { scroll-behavior:smooth; }
+    body { margin:0; min-height:100vh; display:flex; flex-direction:column; background:var(--bg); color:var(--text); font:16px/1.65 -apple-system,BlinkMacSystemFont,"Segoe UI",Arial,sans-serif; }
+    a { color:var(--accent); text-decoration:none; }
+    a:hover { text-decoration:underline; }
+    a:focus-visible { outline:2px solid var(--accent); outline-offset:4px; }
+    .wrap { width:100%; max-width:900px; margin:0 auto; padding:0 28px; }
+    header { border-bottom:1px solid var(--line); }
+    nav { display:flex; justify-content:flex-end; align-items:center; gap:25px; min-height:58px; font-size:.94rem; }
+    nav a { color:var(--text); }
+    nav a:hover { color:var(--accent); }
+    main.wrap { flex:1; padding-top:43px; padding-bottom:36px; }
+    h1,h2,h3 { line-height:1.3; }
+    h1 { font-size:clamp(2.45rem,6vw,3.1rem); font-weight:300; letter-spacing:-.045em; margin:0 0 22px; }
+    h1 strong { font-weight:650; }
+    p { margin:0 0 14px; }
+    .intro { display:flow-root; }
+    .profile { float:right; width:29%; max-width:220px; margin:0 0 16px 32px; }
+    .profile img { display:block; width:100%; height:auto; border-radius:5px; }
+    .contact { font-size:.94rem; margin-top:19px; color:var(--muted); }
+    section { scroll-margin-top:22px; }
+    .publications { margin-top:35px; }
+    h2 { font-size:1.65rem; font-weight:400; letter-spacing:-.025em; margin:0 0 22px; padding-bottom:9px; border-bottom:1px solid var(--line); }
+    .publication { display:flex; align-items:flex-start; gap:23px; margin:0 0 26px; }
+    .pub-body { flex:1; min-width:0; }
+    .pub-image { width:155px; max-height:115px; object-fit:contain; border-radius:4px; margin-top:4px; flex:none; }
+    [hidden] { display:none !important; }
+    h3 { font-size:1.04rem; font-weight:600; margin:0 0 6px; }
+    h3 a { color:var(--text); }
+    h3 a:hover { color:var(--accent); }
+    .authors { font-size:.94rem; margin:0 0 4px; }
+    .self { font-weight:inherit; text-decoration:underline; text-decoration-thickness:1px; text-underline-offset:3px; }
+    sup { font-size:.76em; line-height:0; vertical-align:super; }
+    .venue { font-size:.92rem; color:var(--muted); margin:0 0 9px; font-style:italic; }
+    .pub-links { display:flex; flex-wrap:wrap; align-items:center; gap:7px; }
+    .pub-links a { color:var(--text); border:1px solid var(--outline); border-radius:3px; padding:3px 10px; font-size:.75rem; line-height:1.4; }
+    .pub-links a:hover { color:var(--accent); border-color:var(--accent); text-decoration:none; }
+    .pending { color:var(--muted); font-size:.8rem; margin-left:3px; }
+    .socials { display:flex; align-items:center; justify-content:center; gap:23px; margin:38px 0 5px; }
+    .socials a { color:var(--text); display:inline-flex; align-items:center; justify-content:center; width:42px; height:42px; border-radius:4px; }
+    .socials a:hover { color:var(--accent); }
+    .socials svg { width:30px; height:30px; display:block; }
+    footer { border-top:1px solid var(--line); padding:15px 0; color:var(--muted); font-size:.8rem; text-align:center; }
+    @media(max-width:600px) {
+      .wrap { padding-left:20px; padding-right:20px; }
+      main.wrap { padding-top:30px; }
+      nav { gap:19px; min-height:52px; }
+      .profile { width:36%; margin-left:16px; margin-bottom:12px; }
+      .publication { gap:13px; }
+      .pub-image { width:95px; max-height:95px; }
+      h2 { font-size:1.45rem; }
+    }
+    @media(max-width:380px) {
+      .publication { flex-direction:column; }
+      .pub-image { width:135px; max-height:100px; }
+    }
+    @media(prefers-reduced-motion:reduce) { html { scroll-behavior:auto; } }
+  </style>
+</head>
+<body>
+  <header>
+    <nav class="wrap" aria-label="Main navigation">
+      <a href="#about">about</a>
+      <a href="#publications">publications</a>
+      <!-- When ready, upload cv.pdf and uncomment: <a href="cv.pdf">cv</a> -->
+    </nav>
+  </header>
+  <main class="wrap">
+    <section id="about" aria-label="About Sunggun Lee">
+      <h1><strong>Sunggun</strong> Lee</h1>
+      <div class="intro">
+        <!-- Upload headshot.jpg next to index.html. Missing images stay hidden. -->
+        <aside class="profile" hidden>
+          <img src="headshot.jpg" alt="Portrait of Sunggun Lee" onload="this.parentElement.hidden=false" onerror="this.parentElement.hidden=true">
+        </aside>
+        <p>I am a Ph.D. student in <a href="https://www.ese.upenn.edu/">Electrical and Systems Engineering</a> at the University of Pennsylvania, advised by <a href="https://georgejpappas.org/">Prof. George J. Pappas</a>. I am supported by the <a href="https://www.nsf.gov/funding/initiatives/grfp">NSF Graduate Research Fellowship Program (GRFP)</a>.</p>
+        <p>My research focuses on the safety of foundation models for robotics. I am particularly interested in understanding how these models fail in physical environments and how we can make them safer and more reliable.</p>
+        <p>Previously, I studied biomedical engineering at <a href="https://www.duke.edu/">Duke University</a>. My research journey has taken a few unexpected turns, from nanofluidic biosensors to medical imaging and now robotics!</p>
+        <p class="contact">I&rsquo;m always happy to chat about research or anything else. Feel free to reach out at <a href="mailto:sunggun@seas.upenn.edu">sunggun [at] seas.upenn.edu</a>.</p>
+      </div>
+    </section>
+    <section id="publications" class="publications">
+      <h2>selected publications</h2>
+      <article class="publication">
+        <img class="pub-image" src="shard.png" alt="SHARD research figure" hidden onload="this.hidden=false" onerror="this.hidden=true">
+        <div class="pub-body">
+          <h3><a href="https://arxiv.org/abs/2612.08233">Jailbreaking Robot Coding Agents via Sequential Decomposition Attacks</a></h3>
+          <p class="authors"><span class="self">Sunggun Lee</span><sup>*</sup>, Zachary Ravichandran<sup>*</sup>, Hamed Hassani, George J. Pappas</p>
+          <p class="venue">arXiv preprint, 2026</p>
+          <div class="pub-links">
+            <a href="https://arxiv.org/abs/2612.08233">arXiv</a>
+            <a href="https://shard-jailbreak.github.io/">Project page</a>
+            <span class="pending">Code coming soon</span>
+          </div>
+        </div>
+      </article>
+      <article class="publication">
+        <img class="pub-image" src="physicalharm.png" alt="PhysicalHarm research figure" hidden onload="this.hidden=false" onerror="this.hidden=true">
+        <div class="pub-body">
+          <h3><a href="https://arxiv.org/abs/2612.10080">PhysicalHarm: Safety Testing of Foundation Models for Robotics</a></h3>
+          <p class="authors">Hangtao Zhang, Nicholas Rober, <span class="self">Sunggun Lee</span>, Zachary Ravichandran, Hamed Hassani, George J. Pappas</p>
+          <p class="venue">arXiv preprint, 2026</p>
+          <div class="pub-links">
+            <a href="https://arxiv.org/abs/2612.10080">arXiv</a>
+            <a href="https://physicalharm.pages.dev/">Benchmark &amp; leaderboard</a>
+            <a href="https://github.com/Rookie143/physicalharm">Code</a>
+          </div>
+        </div>
+      </article>
+    </section>
+    <section id="earlier-publications" class="publications">
+      <h2>earlier publications</h2>
+      <article class="publication">
+        <!-- Optional: add venc.png for a thumbnail. -->
+        <img class="pub-image" src="venc.png" alt="VENC selection research figure" hidden onload="this.hidden=false" onerror="this.hidden=true">
+        <div class="pub-body">
+          <h3><a href="https://doi.org/10.1002/jmri.70443">Autonomous Velocity Encoding (VENC) Selection Improves Precision of Quantitative Flow Measurement</a></h3>
+          <p class="authors">Pierre Daudé, Rajiv Ramasawmy, Christine Mancini, Dominique Franson, <span class="self">Sunggun Lee</span>, Anastasia Tsakirellis, W. Patricia Bandettini, Ahsan Javed, Kelvin Chow, Adrienne E. Campbell-Washburn</p>
+          <p class="venue">Journal of Magnetic Resonance Imaging, 2026</p>
+          <div class="pub-links"><a href="https://doi.org/10.1002/jmri.70443">Paper</a></div>
+        </div>
+      </article>
+      <article class="publication">
+        <!-- Optional: add biosensors.png for a thumbnail. -->
+        <img class="pub-image" src="biosensors.png" alt="Nanofluidic biosensors research figure" hidden onload="this.hidden=false" onerror="this.hidden=true">
+        <div class="pub-body">
+          <h3><a href="https://doi.org/10.1016/j.colsurfa.2022.129147">Modifying surface charge density of thermoplastic nanofluidic biosensors by multivalent cations within the slip plane of the electric double layer</a></h3>
+          <p class="authors">Zheng Jia, Junseo Choi, <span class="self">Sunggun Lee</span>, Steven A. Soper, Sunggook Park</p>
+          <p class="venue">Colloids and Surfaces A: Physicochemical and Engineering Aspects, 2022</p>
+          <div class="pub-links"><a href="https://doi.org/10.1016/j.colsurfa.2022.129147">Paper</a></div>
+        </div>
+      </article>
+    </section>
+    <div class="socials" aria-label="Contact and social profiles">
+      <a href="mailto:sunggun@seas.upenn.edu" aria-label="Email Sunggun Lee" title="Email">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="4.5" width="20" height="15" rx="2"/><path d="m3 6 9 7 9-7"/></svg>
+      </a>
+      <a href="www.linkedin.com/in/sunggun-lee" aria-label="LinkedIn profile" title="LinkedIn">
+        <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M20.45 2H3.55C2.69 2 2 2.69 2 3.55v16.9C2 21.31 2.69 22 3.55 22h16.9c.86 0 1.55-.69 1.55-1.55V3.55C22 2.69 21.31 2 20.45 2ZM8 19H5V9.5h3V19ZM6.5 8.2a1.75 1.75 0 1 1 0-3.5 1.75 1.75 0 0 1 0 3.5ZM19 19h-3v-4.7c0-1.12-.02-2.56-1.56-2.56-1.56 0-1.8 1.22-1.8 2.48V19h-3V9.5h2.88v1.3h.04a3.16 3.16 0 0 1 2.84-1.56c3.04 0 3.6 2 3.6 4.6V19Z"/></svg>
+      </a>
+      <a href="https://github.com/sunggunlee" aria-label="GitHub profile" title="GitHub">
+        <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 .75a11.25 11.25 0 0 0-3.56 21.92c.56.1.77-.24.77-.54v-2.1c-3.13.68-3.79-1.33-3.79-1.33-.51-1.3-1.25-1.65-1.25-1.65-1.02-.7.08-.69.08-.69 1.13.08 1.73 1.16 1.73 1.16 1 1.72 2.64 1.22 3.28.93.1-.73.39-1.22.71-1.5-2.5-.28-5.13-1.25-5.13-5.56 0-1.23.44-2.24 1.16-3.03-.12-.28-.5-1.43.11-2.98 0 0 .95-.3 3.1 1.16a10.75 10.75 0 0 1 5.64 0c2.15-1.46 3.1-1.16 3.1-1.16.61 1.55.23 2.7.11 2.98.72.79 1.16 1.8 1.16 3.03 0 4.32-2.63 5.28-5.14 5.56.4.35.76 1.03.76 2.08v3.1c0 .3.2.65.77.54A11.25 11.25 0 0 0 12 .75Z"/></svg>
+      </a>
+    </div>
+  </main>
+  <footer><div class="wrap">&copy; 2026 Sunggun Lee</div></footer>
+</body>
+</html>
